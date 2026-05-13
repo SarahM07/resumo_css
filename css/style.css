@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    font-size: 18px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: darkred;
+}
+
+p {
+    text-align: justify;
+}
+
+.introducao {
+    font-style: italic;
+}
+
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: green;
+}
+
+a:hover {
+    color: white;
+    background-color: orange;
+}
+
+ul.tecnologias li {
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+table {
+    border: thin solid black;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: black;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 10px;
+    border: thin solid black;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
